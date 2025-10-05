@@ -20,7 +20,7 @@ Gamers Hub juga memudahkan pengguna agar dapat mengklik tombol untuk menyaring s
 Gamers Hub juga menyediakan sebuah bar pencarian yang memungkinkan pengguna mengetik kata kunci untuk mencari judul atau deskripsi sumber daya secara real-time.
 
 # Setup Instructions
-1. Salin repository secara lokal -> git clone <link repository>
+1. Salin repository secara lokal -> git clone <[link repository](https://github.com/keananj/Gamers-Hub)>
 2. Buka direktori / lokasi project -> cd <project-folder-name>
 3. Buka <index.html>
 
