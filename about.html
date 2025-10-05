@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamers Hub</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Linking to the CSS file -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <a href="index.html" class="logo">GAMERS HUB</a>
+            <ul class="nav-links">
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#insights">Insights</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="container">
+        <h1>Curated Directory for Competitive Gamers.</h1>
+        <p>Discover the best guides, strategies, videos, and tools to dominate your favorite games—from Valorant and Mobile Legends to Apex Legends.</p>
+    </section>
+
+    <main class="container">
+        <!-- Resource Directory Section -->
+        <section id="resources">
+            <h2>Resource Directory</h2>
+            
+            <!-- Filter & Search Controls -->
+            <div class="controls">
+                <div id="filter-buttons" class="filter-group">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="Valorant">Valorant</button>
+                    <button class="filter-btn" data-category="Mobile Legends">Mobile Legends</button>
+                    <button class="filter-btn" data-category="PUBG">PUBG</button>
+                    <button class="filter-btn" data-category="Tool">Tool</button>
+                </div>
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Search guides, tips, or videos...">
+                </div>
+            </div>
+
+            <!-- Resource Grid -->
+            <div id="resource-grid" class="grid">
+                <!-- Resource cards will be inserted here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Insights Section -->
+        <section id="insights">
+            <h2>Insights & In-Depth Analysis</h2>
+            <div class="grid">
+                <div class="insight-card">
+                    <h3>META Analysis: The Latest Valorant Patch and Its Impact on the Agent Pool</h3>
+                    <p>An in-depth look at how the latest changes will shift team compositions at the competitive level.</p>
+                    <a href="#">Read Analysis &rarr;</a>
+                </div>
+                <div class="insight-card">
+                    <h3>From Hobby to Career: A Guide to Building a Path in Esports</h3>
+                    <p>Practical steps for improving your skills, building a brand, and finding opportunities in the gaming industry.</p>
+                    <a href="#">Read Guide &rarr;</a>
+                </div>
+                 <div class="insight-card">
+                    <h3>The Psychology of Winning: A Pro Gamer's Mentality</h3>
+                    <p>Breaking down the importance of mental fortitude, team communication, and decision-making under pressure.</p>
+                    <a href="#">Read Expert Opinion &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community & Interview Spotlight -->
+        <section id="community" class="spotlight-section">
+            <div class="spotlight-content">
+                <h2>Exclusive Interviews</h2>
+                <p class="expert-name">Chat with "f0rsakeN"</p>
+                <p>We talk with one of the most iconic Valorant players about his journey, training routine, and tips for aspiring pros.</p>
+                <a href="#" class="btn">Watch Interview</a>
+            </div>
+            <div class="spotlight-image">
+                <img src="https://yt3.googleusercontent.com/n4slA9v-52tO_fV4g_p2-y2yXy2_up5_1-2b-c-gJz_jSVGlLwomI3LSH52Bv-2a1W-aF_w=s900-c-k-c0x00ffffff-no-rj" alt="Portrait of a pro player">
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription Section -->
+        <section id="newsletter">
+            <h2>Get Weekly Nexus Info</h2>
+            <p>The best gaming resources and analysis directly to your inbox. No spam, just quality content.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your.email@example.com" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container footer-content">
+            <div class="footer-about">
+                <a href="index.html" class="logo">GAMERS HUB</a>
+                <p>Curating the best content for the current generation of competitive gamers.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#insights">Insights</a></li>
+                    <li><a href="#community">Community</a></li>
+                    <li><a href="about.html">Partnerships</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gamers Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Linking to the JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
